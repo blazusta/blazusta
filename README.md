@@ -7,10 +7,10 @@
 ---
 
 ### 👨‍💻 Quick Bio
-* 🔭 I’m currently working on developing and improving **[RingWeather](https://github.com/blazusta/RingWeather)**.
+* 🔭 I’m currently working on developing **[RingWeather](https://github.com/blazusta/ai-news-summarizer)**.
 * 🌱 I solve programming challenges, work with APIs, and build Command-Line Interfaces (CLIs).
 * 💡 I focus on writing clean, secure, and professionally documented code.
-* 📫 How to reach me: **[blazusta@gmail.com]**
+* 📫 How to reach me: **blazusta@gmail.com**
 
 ### 🛠️ Languages & Tools
 <p align="center">
